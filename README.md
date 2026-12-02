@@ -8,7 +8,7 @@
 
 <p>
   <img src="https://raw.githubusercontent.com/Rawdyrathaur/Tab_story/main/tab-story/public/icons/icon-128.png" width="20" valign="middle" style="vertical-align:middle;" alt="Tab Story">
-  <strong><a href="https://chromewebstore.google.com/detail/tab-story/nhjglpjgddjcjafdabmepgalnaejnleb">Tab Story</a></strong>
+  <strong><a href="https://chromewebstore.google.com/detail/tabrevo/hgikoojlccdklfmhcmhgoefjiinffmni>Tab Story</a></strong>
   — Your personal tab organizer with a clean, intuitive UI.
 </p>
 
